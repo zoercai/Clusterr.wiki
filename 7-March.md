@@ -15,3 +15,4 @@ Milestones
 * Exhibition: make everything look nice, talk to industry people
 
 Gill's focus is on probabilistic data matching
+Regular meetings Monday 12pm every week
