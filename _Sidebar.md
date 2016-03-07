@@ -7,6 +7,7 @@
 - Worklogs
   - [[Zoe]]
   - [[CJ]]
+-[[Resources]]
 - Meetings
    - [[Minutes]]
       - [[7 March]]
