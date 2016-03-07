@@ -16,3 +16,8 @@ Milestones
 
 Gill's focus is on probabilistic data matching
 Regular meetings Monday 12pm every week
+
+Tasks for this week:
+* 5 research papers each
+* Zoe: try implementation
+* CJ: go through newspaper articles manually and extract commonalities
