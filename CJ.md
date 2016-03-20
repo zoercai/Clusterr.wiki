@@ -1,0 +1,32 @@
+* **Saturday 5 March** - Researching Tf-Idf and exploring possible solutions - 2 Hours 
+* **Saturday 19 March** - Manual news article dissection - 2 Hours
+
+Some ideas from manually going through news articles
+
+* Dissection of title into individual words and phrases
+* Cross check the dissection of title with frequency within article
+* Frequency of phrase / word becomes significant when exceeding a certain value calculated from the length of the article
+* Top phrases of 3 words
+* Top phrases of 2 words
+
+
+**Related resources**
+
+http://www.online-utility.org/text/analyzer.jsp
+
+When putting this news article
+
+http://www.cbsnews.com/news/thousands-protest-donald-trump-in-new-york-city-election-2016/
+
+Which is a recent article about recent protests of Donald Trump in Manhattan New York.
+
+Through the text analyser, the top (individual words) (excluding common words such as "the" "in" "a" etc) are...
+
+"trump" at 12 counts
+"protest" at 6 counts
+"protesters" at 5 counts
+"donald" at 5 counts
+"york" at 4 counts
+"new" at 4 counts
+
+So with this example word frequency is definitely bringing in substantial results.
