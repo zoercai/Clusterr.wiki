@@ -6,6 +6,7 @@ Some ideas from manually going through news articles
 * Dissection of title into individual words and phrases
 * Cross check the dissection of title with frequency within article
 * Frequency of phrase / word becomes significant when exceeding a certain value calculated from the length of the article
+(More significant if theres 3 mentions in an article of 100 words, rather than 10 mentions in 2000 words etc)
 * Top phrases of 3 words
 * Top phrases of 2 words
 
