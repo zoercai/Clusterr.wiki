@@ -39,3 +39,12 @@ http://tartarus.org/martin/PorterStemmer/
 Information retrieval (IR) is finding material (usually documents) of an unstructured nature (usually text) that satisfies an information need from within large collections (usually stored on computers). - Introduction to information retrieval
 
 Clustering is the most common form of unsupervised learning. No super- vision means that there is no human expert who has assigned documents to classes.
+
+
+
+Given a set of documents D = {d1, d2, d3 ... dN}, and a desired number of clusters and an objective function that evaluates the quality of the clustering, we want to compute  : D → {1, . . . , K} that minimizes (or, in other cases, maximizes) the objective function. The objective function is often described as the distance or similarity between documents. This can be done through Vector Space Classification.
+
+**Vector Space Classification**  
+Represents each document as a vector with one real valued component (such as the tf-idf weight).
+
+
