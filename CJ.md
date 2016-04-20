@@ -47,4 +47,11 @@ Given a set of documents D = {d1, d2, d3 ... dN}, and a desired number of cluste
 **Vector Space Classification**  
 Represents each document as a vector with one real valued component (such as the tf-idf weight).
 
+The Vector for a document is defined with one component in the vector for each term in the document. The set of documents in a collection can then be viewed as a set of vectors in a vector space. 
+
+**Quantifying Distance**  
+1.) Maybe consider the magnitude of the vector difference between two document vectors. Can have drawbacks. 2 documents with very similar content may have a large difference due to document length.  
+2.) To compensate for this, we can compute the _cosine similarity_ of their vector representations.  
+
+
 
