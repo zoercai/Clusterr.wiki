@@ -31,3 +31,8 @@ Through the text analyser, the top (individual words) (excluding common words su
 "new" at 4 counts
 
 So with this example word frequency is definitely bringing in substantial results.
+
+
+Porter' suffix stripping algorithm
+http://tartarus.org/martin/PorterStemmer/
+
