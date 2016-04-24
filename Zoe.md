@@ -5,6 +5,14 @@
 * **Sunday 13 March**: Research articles & papers (2 hours)
 * **Sunday 20 March**: Set up Maven project, added tfidf code, watched Weka tutorials (4 hours)
 * **Friday 22 April**: Planning, research (4 hours)
-* **Saturday 23 April**: Research, learning about Python and NLTK and Scikit-learn. Implement preprocessor and tf-idf and cosine similarity. (12 hours)
+* **Saturday 23 April**: Research, learning about Python and NLTK and Scikit-learn. Implemented preprocessor and tf-idf. (12 hours)
+* **Sunday 24 April**: Research, implemented cosine similarity, PCA, and visualisation. (10 hours)
 
 Use each word's tf-idf in each newspaper article as a feature, may need to normalise everything. Then use k-means clustering on the data to form clusters of articles.
+
+TODO:
+* Try out K-means clustering
+* Will need another clustering method to determine cluster number automatically (might be able to use PCA noise and K-means)
+* Label the points in the graph as the document name
+* Test with more datasets!
+* Javascript, data visualisation, make beautiful and interactive GUI
