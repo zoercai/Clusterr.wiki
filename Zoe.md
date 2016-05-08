@@ -8,6 +8,8 @@
 * **Saturday 23 April**: Research, learning about Python and NLTK and Scikit-learn. Implemented preprocessor and tf-idf. (12 hours)
 * **Sunday 24 April**: Research, implemented cosine similarity, PCA, and visualisation. (10 hours)
 * **Saturday 30 April**: Interim report and research (10 hours)
+* **Saturday 7 May**: Interim report and research (5 hours)
+* **Sunday 8 May**: Interim report and research (8 hours)
 
 Use each word's tf-idf in each newspaper article as a feature, may need to normalise everything. Then use k-means clustering on the data to form clusters of articles.
 
