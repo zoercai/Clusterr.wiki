@@ -10,6 +10,7 @@
 * **Saturday 30 April**: Interim report and research (10 hours)
 * **Saturday 7 May**: Interim report and research (5 hours)
 * **Sunday 8 May**: Interim report and research (8 hours)
+* **June**: 
 * **Wednesday 6 July**: Hierarchical clustering (10 hours)
 * **Sunday 10 July**: Testing tf-idf and clustering accuracy (2 hours)
 
