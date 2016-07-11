@@ -13,6 +13,7 @@
 * **June**: 
 * **Wednesday 6 July**: Hierarchical clustering (10 hours)
 * **Sunday 10 July**: Testing tf-idf and clustering accuracy (2 hours)
+* **Monday 11 July**: Testing (2 hours)
 
 Use each word's tf-idf in each newspaper article as a feature, may need to normalise everything. Then use k-means clustering on the data to form clusters of articles.
 
