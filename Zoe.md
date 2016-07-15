@@ -15,6 +15,8 @@
 * **Sunday 10 July**: Testing tf-idf and clustering accuracy (2 hours)
 * **Monday 11 July**: Testing (2 hours)
 * **Tuesday 12 July**: Research for web app: Udacity courses (5 hours)
+* **Friday 15 July**: Research for web app: Udacity courses (3 hours)
+
 
 Use each word's tf-idf in each newspaper article as a feature, may need to normalise everything. Then use k-means clustering on the data to form clusters of articles.
 
