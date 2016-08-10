@@ -17,14 +17,14 @@
 * **Tuesday 12 July**: Research for web app: Udacity courses (5 hours)
 * **Friday 15 July**: Research for web app: Udacity courses (3 hours)
 * **Saturday 16 July**: Research for web app: Udacity courses (4 hours)
-* **Monday 18 July**: Research for web app: Udacity courses (2 hours)
+* **Monday 18 July**: Research for web app: Completed Udacity course: Intro to Backend (2 hours)
 * **Tuesday 19 July**: Research for web app: Udacity courses (4 hours)
 * **Thursday 21 July — Sunday 31 July**: Laptop water damage
 * **Saturday 6 August**: Udacity course (6 hours)
 * **Sunday 7 August**: Udacity course (4 hours)
 * **Tuesday 9 August**: Udacity course (3 hours)
 * **Wednesday 10 August**: Udacity course (4 hours)
-* **Thursday 11 August**: Completed Udacity course: Full Stack Foundations (1.5 hours)
+* **Thursday 11 August**: Completed Udacity course: Full Stack Foundations, experimented with the Guardian API (2 hours)
 
 Use each word's tf-idf in each newspaper article as a feature, may need to normalise everything. Then use k-means clustering on the data to form clusters of articles.
 
