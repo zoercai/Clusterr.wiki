@@ -24,7 +24,7 @@
 * **Sunday 7 August**: Udacity course (4 hours)
 * **Tuesday 9 August**: Udacity course (3 hours)
 * **Wednesday 10 August**: Udacity course (4 hours)
-* **Thursday 11 August**: Completed Udacity course: Full Stack Foundations, experimented with the Guardian API (2 hours)
+* **Thursday 11 August**: Completed Udacity course: Full Stack Foundations, experimented with the Guardian API, added API result retrieval from Guardian (2 hours)
 
 Use each word's tf-idf in each newspaper article as a feature, may need to normalise everything. Then use k-means clustering on the data to form clusters of articles.
 
