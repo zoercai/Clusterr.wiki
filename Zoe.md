@@ -26,6 +26,7 @@
 * **Wednesday 10 August**: Udacity course (4 hours)
 * **Thursday 11 August**: Completed Udacity course: Full Stack Foundations, experimented with the Guardian API, added API result retrieval from Guardian (4 hours)
 * **Friday 12 August**: Completed Udacity course: AJAX, looked into graphing/charting libraries (5 hours)
+* **Saturday 13 August**: Refactored processing & clustering code, improved accuracy of results (now completely correct with one test set! 😃 ), set up web application (12 hours)
 
 Use each word's tf-idf in each newspaper article as a feature, may need to normalise everything. Then use k-means clustering on the data to form clusters of articles.
 
