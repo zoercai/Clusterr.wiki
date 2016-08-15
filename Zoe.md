@@ -10,7 +10,7 @@
 * **Saturday 30 April**: Interim report and research (10 hours)
 * **Saturday 7 May**: Interim report and research (5 hours)
 * **Sunday 8 May**: Interim report and research (8 hours)
-* **June**: Semester break
+* **June**: Last weeks of the semester, everything from other courses are due! Exams and semester break
 * **Wednesday 6 July**: Hierarchical clustering (10 hours)
 * **Sunday 10 July**: Testing tf-idf and clustering accuracy (2 hours)
 * **Monday 11 July**: Testing (2 hours)
