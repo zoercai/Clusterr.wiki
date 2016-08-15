@@ -28,7 +28,8 @@
 * **Friday 12 August**: Completed Udacity course: AJAX, looked into graphing/charting libraries (5 hours)
 * **Saturday 13 August**: Refactored processing & clustering code, improved accuracy of results (now completely correct with one test set! 😃 ), set up web application (12 hours)
 * **Sunday 14 August**: Set up data visualisation working with web app, configuring and debugging visualisation (15 hours)
-* **Monday 15 August**: Added labels to nodes to show titles of articles upon hover, added option to retrieve a different number of articles (instead of the default 10), added zoom and pan and responsive canvas, made length between nodes and centroids represent the dis-similarity between articles and centroids (10 hours)
+* **Monday 15 August**: Added labels to nodes to show titles of articles upon hover, added option to retrieve a different number of articles (instead of the default 10), added zoom and pan and responsive canvas, made length between nodes and centroids represent the dis-similarity between articles and centroids, improved UI and visualisation (8 hours)
+* **Tuesday 16 August**: linked centroids to main centroid, added loading screen (2 hours)
 
 Use each word's tf-idf in each newspaper article as a feature, may need to normalise everything. Then use k-means clustering on the data to form clusters of articles.
 
