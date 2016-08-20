@@ -18,14 +18,14 @@ Number of (Max.) Clusters: 20
 From: 10/7/16  
 To: 10/8/16  
 
-**Output:**
+**Output:**  
 Number of Clusters chosen: 20  
 Silhouette value for optimum no. of clusters: 0.194236168635  
 
 **Test 3**
 
-**Input:**
-Number of Articles: 120 
+**Input:**  
+Number of Articles: 120  
 Number of (Max.) Clusters: 20  
 From: 10/7/16  
 To: 10/8/16  
