@@ -33,7 +33,7 @@
 * **Wednesday 17 August**: altered article retrieval to retrieve live blogs with more than one article on a page properly. Increased default limit of articles retrieved. Tried to deploy to AWS. Added requirements.txt for project setup. (6 hours)
 * **Thursday 18 August**: Set up AWS EC2 (still having trouble deploying though). Research into Stanford NLP for use in tfidf calculations. Added Named Entity Recognition to improve accuracy of input data to clustering algorithms. Fixed major bug, clustering working much better now! Reverting back to original tfidf approach (12 hours)
 * **Friday 19 August**: Testing and validating clusters, setting up EC2 (4 hours)
-* **Sunday 21 August**: Integrated clustering algorithms to improve accuracy, improved hierarchical clustering, and refactored code, cleaned up console output & better commenting (6 hours)
+* **Sunday 21 August**: Integrated clustering algorithms to improve accuracy, improved hierarchical clustering, and refactored code, cleaned up console output & better commenting. Fine tuned hierarchical clustering and removed "unfair" comparison of the "goodness" of the clusters (8 hours)
 
 Use each word's tf-idf in each newspaper article as a feature, may need to normalise everything. Then use k-means clustering on the data to form clusters of articles.
 
