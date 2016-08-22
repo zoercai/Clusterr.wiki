@@ -1,4 +1,4 @@
-| Clustering Method| Number of Documents | Number of Clusters | Time Taken (S) | 
+| Clustering Method| Number of Documents | Number of Max. Clusters | Time Taken (S) | 
 |:-------------:|:-------------:|:-------------:|-----:|
 | MBK     | 100 | 20 | 1.01173400879 |
 | MBK     | 100 | 20 | 1.18530797958 |
