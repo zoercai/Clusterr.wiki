@@ -14,4 +14,5 @@
       - [[14 March]]
       - [[15 March (Interim Report Lecture)]]
 - Test Results
-   - [[Test Runs]]
+   - [[Silhouette Test Runs]]
+   - [[K-means / K-Batch Means]]
