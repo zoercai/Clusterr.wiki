@@ -35,6 +35,7 @@
 * **Friday 19 August**: Testing and validating clusters, setting up EC2 (4 hours)
 * **Sunday 21 August**: Integrated clustering algorithms to improve accuracy, improved hierarchical clustering, and refactored code, cleaned up console output & better commenting. Fine tuned hierarchical clustering and removed "unfair" comparison of the "goodness" of the clusters (8 hours)
 * **Monday 22 August**: Better fonts for UI, testing responsiveness. Deployed web app and it's finally up! 🎆  Added review app & git workflow (14 hours)
+* **Saturday 27 August**: Lowered default settings due to deployment server restrictions (0.5 hour)
 
 Use each word's tf-idf in each newspaper article as a feature, may need to normalise everything. Then use k-means clustering on the data to form clusters of articles.
 
