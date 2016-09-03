@@ -36,12 +36,7 @@
 * **Sunday 21 August**: Integrated clustering algorithms to improve accuracy, improved hierarchical clustering, and refactored code, cleaned up console output & better commenting. Fine tuned hierarchical clustering and removed "unfair" comparison of the "goodness" of the clusters (8 hours)
 * **Monday 22 August**: Better fonts for UI, testing responsiveness. Deployed web app and it's finally up! 🎆  Added review app & git workflow (14 hours)
 * **Saturday 27 August**: Lowered default settings due to deployment server restrictions (0.5 hour)
-
-Use each word's tf-idf in each newspaper article as a feature, may need to normalise everything. Then use k-means clustering on the data to form clusters of articles.
-
-TODO:
-* Try out K-means clustering
-* Will need another clustering method to determine cluster number automatically (might be able to use PCA noise and K-means)
-* Label the points in the graph as the document name
-* Test with more datasets!
-* Javascript, data visualisation, make beautiful and interactive GUI
+* **Tuesday 30 August**: Seminar prep (4 hours)
+* **Thursday 1 September**: Poster (10 hours)
+* **Friday 2 September**: Poster (5 hours)
+* **Saturday 3 September**: Seminar prep (3 hours)
