@@ -40,3 +40,4 @@
 * **Thursday 1 September**: Poster (10 hours)
 * **Friday 2 September**: Poster (5 hours)
 * **Saturday 3 September**: Seminar prep (3 hours)
+* **Sunday 4 September**: Poster done + Seminar prep (5 hours)
