@@ -49,4 +49,4 @@
 * **Saturday-Monday 10-12 September**: Final report (25 hours)
 * **Thursday 15 September**: Set up poster for exhibition (1 hour)
 * **Friday 16 September**: Exhibition (9.5 hours)
-* **Sunday 18 September**: Final code commenting & documentation for Compendium submission (2 hours)
+* **Sunday 18 September**: Final code commenting & documentation for Compendium submission (2.5 hours)
