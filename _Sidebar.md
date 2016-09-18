@@ -1,9 +1,4 @@
 - [[Home]]
-- Project Plan
-  - [[Project Plan]]
-  - [[Scheduling and Work Breakdown]]
-  - [[Project Management]]
-- Project Documentation
 - Worklogs
   - [[Zoe]]
   - [[CJ]]
