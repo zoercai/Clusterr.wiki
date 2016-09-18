@@ -4,9 +4,8 @@
   - [[CJ]]
 - [[Resources]]
 - Meetings
-   - [[Minutes]]
+   - Minutes
       - [[7 March]]
-      - [[14 March]]
       - [[15 March (Interim Report Lecture)]]
 - Test Results
    - [[Silhouette Test Runs]]
