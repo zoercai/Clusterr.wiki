@@ -3,10 +3,9 @@
   - [[Zoe]]
   - [[CJ]]
 - [[Resources]]
-- Meetings
-   - Minutes
-      - [[7 March]]
-      - [[15 March (Interim Report Lecture)]]
+- Meetings Minutes
+   - [[7 March]]
+   - [[15 March (Interim Report Lecture)]]
 - Test Results
    - [[Silhouette Test Runs]]
    - [[K-means / K-Batch Means]]
